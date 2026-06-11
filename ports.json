@@ -1,0 +1,26 @@
+{
+  "_note": "Connection-standard port map for organ-persona-seed-predicates. Types reference the orchestrator vocabulary (vendored locally as types.json — canonical source was 404 at build time; reconcile type names per PR description). This organ is MULTI-OPERATION: decide() dispatches on the required 'op' discriminator, so most inputs are conditionally required (required:false) and each call produces exactly ONE of the listed outputs. Inputs = the exact set of state.get(...) keys read by decide(); outputs = the union of keys written under the decide() 'output' dict across all ops (plus 'error' for the fail-safe path).",
+  "inputs": [
+    {"name": "op", "type": "string", "required": true},
+    {"name": "pending_count", "type": "integer", "required": false},
+    {"name": "live_depth", "type": "integer", "required": false},
+    {"name": "target_depth", "type": "integer", "required": false},
+    {"name": "active_slots", "type": "integer", "required": false},
+    {"name": "items_per_slot", "type": "integer", "required": false},
+    {"name": "floor", "type": "integer", "required": false},
+    {"name": "ceiling", "type": "integer", "required": false},
+    {"name": "persona_config", "type": "object", "required": false},
+    {"name": "queue_empty", "type": "boolean", "required": false},
+    {"name": "requirement", "type": "object", "required": false},
+    {"name": "key_present", "type": "boolean", "required": false}
+  ],
+  "outputs": [
+    {"name": "is_empty", "type": "boolean"},
+    {"name": "should_promote", "type": "boolean"},
+    {"name": "target_depth", "type": "integer"},
+    {"name": "should_fire", "type": "boolean"},
+    {"name": "requirement", "type": "object"},
+    {"name": "blocked", "type": "boolean"},
+    {"name": "error", "type": "object"}
+  ]
+}

@@ -1,0 +1,1 @@
+{"state": {"op": "seed_blocked_on_missing_key", "requirement": {"tenant_slug": "yourpropertyzone", "scopes": ["feedback:write"]}, "key_present": false}}

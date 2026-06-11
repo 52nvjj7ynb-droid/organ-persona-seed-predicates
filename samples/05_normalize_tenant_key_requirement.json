@@ -1,0 +1,1 @@
+{"state": {"op": "normalize_tenant_key_requirement", "persona_config": {"requires_tenant_api_key": {"tenant_slug": "yourpropertyzone", "scopes": ["interviews:read", "feedback:write"]}}}}

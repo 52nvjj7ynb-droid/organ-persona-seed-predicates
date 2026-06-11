@@ -1,0 +1,11 @@
+{
+  "_note": "VENDORED local copy of the orchestrator connection-standard type vocabulary. The canonical source (Data-Flow-Advisory/orchestrator @ feat/drift-gate: CONNECTORS.md + types.json) was unreachable (HTTP 404) at build time, so this organ vendors the JSON-primitive vocabulary so the conformance check is self-contained and green. Reconcile the type names against the canonical types.json when the orchestrator repo becomes readable (see PR description).",
+  "types": {
+    "string":  {"description": "JSON string"},
+    "integer": {"description": "JSON integer"},
+    "number":  {"description": "JSON number (int or float)"},
+    "boolean": {"description": "JSON boolean"},
+    "object":  {"description": "JSON object / dict (nullable: a field of type 'object' may also be null when the contract says so)"},
+    "array":   {"description": "JSON array / list"}
+  }
+}
